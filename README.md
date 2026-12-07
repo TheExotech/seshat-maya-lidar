@@ -4,13 +4,13 @@
 **Date of Record / Priority Stamp:** `2026-12-07`  
 **Code License:** MIT (`scripts/`)  
 **Text, Figures & Summary Data License:** CC BY 4.0 (`paper/`, `docs/`, `plates/`, `data/`)  
-**Heritage Protection Notice:** Exact WGS84 coordinates, flightline identifiers, and georeferenced rasters for all candidate sites are **intentionally redacted** in accordance with Mexican federal heritage law (*Ley Federal sobre Monumentos y Zonas Arqueologicos, Artisticos e Historicos*) and standard archaeological remote-sensing ethics. Unredacted coordinates are reserved exclusively for confidential verification with Mexico's *Instituto Nacional de Antropologia e Historia* (INAH) and credentialed Maya archaeologists.
+**Heritage Protection Notice:** Exact WGS84 coordinates, flightline identifiers, and georeferenced rasters for all candidate sites are **intentionally redacted** in accordance with Mexican federal heritage law (*Ley Federal sobre Monumentos y Zonas Arqueologicos, Artisticos e Historicos*) and standard archaeological remote-sensing ethics. Unredacted coordinates are prepared exclusively for confidential verification with Mexico's *Instituto Nacional de Antropologia e Historia* (INAH) and credentialed Maya archaeologists.
 
 ---
 
 ## Overview
 
-Public airborne LiDAR transects originally flown for tropical forest biomass and carbon accounting have emerged as a major source for landscape-scale archaeology across the Maya Lowlands and Amazonia (Peripato et al. 2023; Auld-Thomas et al. 2024; Britton et al. 2026). This repository presents a lightweight, streaming Python Relief Visualization Toolbox (`RVT`) and orthogonal-geometry detection pipeline applied across **180 public 1 m bare-earth forestry transects** from the NASA G-LiHT AMIGA-Carb 2013 campaign (archived on OpenTopography as `MX13W_Britton` and `MX13E_Britton`).
+Public airborne LiDAR transects originally flown for tropical forest biomass and carbon accounting have emerged as a major source for landscape-scale archaeology across the Maya Lowlands and Amazonia (Peripato et al. 2023; Auld-Thomas et al. 2024; Britton et al. 2026). This repository presents a lightweight, streaming Python Relief Visualization Toolbox (`RVT`) and orthogonal-geometry detection pipeline applied across **180 public 1 m bare-earth forestry transects** from the NASA G-LiHT AMIGA-Carb 2013 campaign (sourced from the public 234-transect OpenTopography `MX13E_Britton` eastern release; `MX13W_Britton` is currently embargoed on the portal). All surviving candidate complexes derive exclusively from `MX13E_Britton`.
 
 Following end-to-end calibration on two published positive-control monuments (Aguada Fenix in Tabasco, Mexico, and an Acre geometric earthwork in Brazil) and a five-gate falsification workflow (intact canopy verification, OpenStreetMap infrastructure veto, 40 m swath-edge erosion, raw `.laz` ground-return density checks, and cross-checks against the 6,081-site Witschey and Brown MayaGIS Atlas plus 2023-2026 published LiDAR discoveries), the scan isolated **two substantial, closed-canopy Maya civic-ceremonial complexes** absent from open academic site atlases and public remote-sensing catalogs:
 
@@ -24,7 +24,8 @@ Following end-to-end calibration on two published positive-control monuments (Ag
    - **Architecture (0.33 m bare-earth DTM, `1.83` ground pts/m^2):** **`28` distinct architectural structures** forming a fortified hilltop acropolis (`12,756.2 m^2` / `1.28 ha` built footprint, **`34,907.8 m^3`** engineered volume). Features an enclosed ~70 x 70 m walled courtyard flanked by **temple pyramids reaching `9.74 m` and `8.65 m`** above the upper plaza floor, plus nested eastern range quadrangles.
    - **Isolation in Open Atlases:** `12.47 km` from the nearest MayaGIS record and `29.43 km` from Valeriana.
 
-*(A third genuine ceremonial center in interior Bacalar, Quintana Roo, comprising `22` structures and `19,646.0 m^3` volume, was demoted to secondary status because an unpaved rural track intersects its southern margin.)*
+- **Note on Resolution & Reproducibility:** During 1 m screening (`scripts/rvt_detector.py`), `detect_maya_complexes` requires `ortho_coherence >= 1.48`, which both candidates exceed (`1.89` for Site A, `score = 768.57`; `2.05` for Site B, `score = 1669.75`). In the 0.33 m post-audit (`data/morphometrics_summary_redacted.json`), `ortho_coherence` computed on 40 m-masked 0.33 m crops drops to `1.27` (Site A) and `1.47` (Site B) because sub-meter `np.gradient` responds to fine-scale canopy-floor micro-relief.
+- **INAH & Prior-Art Status:** These complexes are **not yet field-verified or confirmed by INAH**. While absent from open atlases (MayaGIS, Valeriana 2024, Ocomtun 2023, Minanbe 2026), Britton et al. (2026) report `57,181` automated CNN structure detections across G-LiHT whose coordinates remain unpublished; individual mounds within Site A or Site B may appear in unpublished `Q2000` runs or INAH's confidential *Registro Publico*.
 
 ---
 
@@ -77,7 +78,8 @@ seshat-maya-lidar/
 ├── data/
 │   └── morphometrics_summary_redacted.json   # Coordinate-free morphometric metrics
 └── scripts/
-    └── rvt_detector.py                       # Reusable RVT (LRM, Hillshade, SVF) & complex detector
+    ├── rvt_detector.py                       # Reusable RVT (LRM, Hillshade, SVF) & complex detector
+    └── scan_mx13_stream.py                   # Streaming 1 m GeoTIFF batch scanner for OpenTopography S3
 ```
 
 ---

@@ -3,7 +3,7 @@
     "site_code": "Site A",
     "tier": "Primary",
     "region": "Interior Quintana Roo, Mexico (Municipality of Jose Maria Morelos)",
-    "coordinates": "REDACTED (transmitted confidentially to INAH; SHA-256 committed 2026-12-07)",
+    "coordinates": "REDACTED (prepared for confidential transmission to INAH; SHA-256 committed 2026-12-07)",
     "dtm_resolution_m": 0.33,
     "raw_ground_points_500m_tile": 830790,
     "ground_point_density_per_m2": 3.32,
@@ -13,7 +13,6 @@
     "total_architectural_footprint_m2": 3589.4,
     "total_engineered_dtm_volume_m3": 10568.3,
     "local_dtm_range_m": 10.3,
-    "ortho_coherence": 1.27,
     "canny_hough_lines": 75,
     "ortho_line_pairs": 190,
     "osm_ways_within_500m": 0,
@@ -55,13 +54,17 @@
         "dtm_volume_m3": 810.2,
         "orientation_deg": 85.4
       }
-    ]
+    ],
+    "source_collection": "MX13E_Britton (public OpenTopography)",
+    "ortho_coherence_1m_detector": 1.89,
+    "detector_score_1m": 768.57,
+    "ortho_coherence_033m_40m_masked": 1.27
   },
   {
     "site_code": "Site B",
     "tier": "Primary",
     "region": "Southern Hopelchen, Campeche, Mexico",
-    "coordinates": "REDACTED (transmitted confidentially to INAH; SHA-256 committed 2026-12-07)",
+    "coordinates": "REDACTED (prepared for confidential transmission to INAH; SHA-256 committed 2026-12-07)",
     "dtm_resolution_m": 0.33,
     "raw_ground_points_500m_tile": 457961,
     "ground_point_density_per_m2": 1.83,
@@ -71,7 +74,6 @@
     "total_architectural_footprint_m2": 12756.2,
     "total_engineered_dtm_volume_m3": 34907.8,
     "local_dtm_range_m": 41.8,
-    "ortho_coherence": 1.47,
     "canny_hough_lines": 103,
     "ortho_line_pairs": 402,
     "osm_ways_within_500m": 0,
@@ -113,13 +115,17 @@
         "dtm_volume_m3": 546.9,
         "orientation_deg": 39.8
       }
-    ]
+    ],
+    "source_collection": "MX13E_Britton (public OpenTopography)",
+    "ortho_coherence_1m_detector": 2.05,
+    "detector_score_1m": 1669.75,
+    "ortho_coherence_033m_40m_masked": 1.47
   },
   {
     "site_code": "Site C",
     "tier": "Secondary (Road-Impacted)",
     "region": "Interior Bacalar, Quintana Roo, Mexico",
-    "coordinates": "REDACTED (transmitted confidentially to INAH; SHA-256 committed 2026-12-07)",
+    "coordinates": "REDACTED (prepared for confidential transmission to INAH; SHA-256 committed 2026-12-07)",
     "dtm_resolution_m": 0.33,
     "raw_ground_points_500m_tile": 1616627,
     "ground_point_density_per_m2": 6.47,
@@ -129,7 +135,6 @@
     "total_architectural_footprint_m2": 6632.8,
     "total_engineered_dtm_volume_m3": 19646.0,
     "local_dtm_range_m": 20.3,
-    "ortho_coherence": 1.22,
     "canny_hough_lines": 121,
     "ortho_line_pairs": 425,
     "osm_ways_within_500m": 1,
@@ -171,6 +176,8 @@
         "dtm_volume_m3": 1043.5,
         "orientation_deg": 70.5
       }
-    ]
+    ],
+    "source_collection": "MX13E_Britton (public OpenTopography)",
+    "ortho_coherence_033m_40m_masked": 1.22
   }
 ]

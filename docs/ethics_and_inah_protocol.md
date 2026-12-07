@@ -11,7 +11,7 @@ Following international archaeological remote-sensing standards (including *Anti
 
 ## 2. Confidential Verification Workflow
 
-Unredacted coordinates, transect IDs, and 0.33 m georeferenced crops are transmitted solely through private, confidential correspondence to:
+Unredacted coordinates, transect IDs, and 0.33 m georeferenced crops are prepared exclusively for private, confidential correspondence with:
 1. **Centro INAH Quintana Roo** (for verification of Site A and Site C against the non-public *Registro Publico*).
 2. **Centro INAH Campeche** (for verification of Site B against the non-public *Registro Publico*).
 3. **Credentialed Maya remote-sensing researchers** (upon institutional request, subject to non-disclosure of coordinates).
