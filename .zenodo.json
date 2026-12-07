@@ -1,0 +1,29 @@
+{
+  "title": "Automated Multi-Scale RVT LiDAR Detection of Closed-Canopy Maya Civic-Ceremonial Complexes in Public Forestry Transects",
+  "description": "Deterministic multi-scale Relief Visualization Toolbox (RVT) and orthogonal-geometry LiDAR pipeline applied across 180 public 1 m NASA G-LiHT forestry transects (OpenTopography MX13_Britton) in the Maya Lowlands. Calibrated on published positive controls (Aguada Fenix and an Acre geometric earthwork), the workflow identifies two closed-canopy Maya civic-ceremonial complexes in interior Quintana Roo (18 structures, 6.5 m twin pyramids, 10,568 m^3) and southern Hopelchen, Campeche (28 structures, 9.7 m hilltop acropolis pyramid, 34,908 m^3) absent from open academic atlases. Exact coordinates are redacted in compliance with archaeological heritage-protection ethics and SHA-256 committed pending confidential verification with INAH.",
+  "creators": [
+    {
+      "name": "Tsygankov, Andrei",
+      "orcid": "0009-0009-5580-494X"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "keywords": [
+    "LiDAR",
+    "Maya archaeology",
+    "remote sensing",
+    "Relief Visualization Toolbox",
+    "geospatial",
+    "digital heritage",
+    "Yucatan Peninsula"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/TheExotech/seshat-maya-lidar",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

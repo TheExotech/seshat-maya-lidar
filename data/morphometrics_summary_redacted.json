@@ -1,0 +1,176 @@
+[
+  {
+    "site_code": "Site A",
+    "tier": "Primary",
+    "region": "Interior Quintana Roo, Mexico (Municipality of Jose Maria Morelos)",
+    "coordinates": "REDACTED (transmitted confidentially to INAH; SHA-256 committed 2026-12-07)",
+    "dtm_resolution_m": 0.33,
+    "raw_ground_points_500m_tile": 830790,
+    "ground_point_density_per_m2": 3.32,
+    "n_structures_ge_1_2m": 18,
+    "max_dtm_relief_m": 6.52,
+    "max_lrm_relief_m": 4.91,
+    "total_architectural_footprint_m2": 3589.4,
+    "total_engineered_dtm_volume_m3": 10568.3,
+    "local_dtm_range_m": 10.3,
+    "ortho_coherence": 1.27,
+    "canny_hough_lines": 75,
+    "ortho_line_pairs": 190,
+    "osm_ways_within_500m": 0,
+    "nearest_mayagis_site_km": 21.26,
+    "dist_valeriana_km": 85.75,
+    "top_5_structures": [
+      {
+        "area_m2": 947.6,
+        "dtm_relief_m": 6.52,
+        "lrm_max_m": 4.91,
+        "dtm_volume_m3": 3167.8,
+        "orientation_deg": 61.9
+      },
+      {
+        "area_m2": 253.2,
+        "dtm_relief_m": 6.51,
+        "lrm_max_m": 5.79,
+        "dtm_volume_m3": 964.3,
+        "orientation_deg": 67.8
+      },
+      {
+        "area_m2": 157.8,
+        "dtm_relief_m": 6.48,
+        "lrm_max_m": 5.73,
+        "dtm_volume_m3": 549.6,
+        "orientation_deg": -65.7
+      },
+      {
+        "area_m2": 183.5,
+        "dtm_relief_m": 5.4,
+        "lrm_max_m": 4.16,
+        "dtm_volume_m3": 646.0,
+        "orientation_deg": -1.8
+      },
+      {
+        "area_m2": 261.9,
+        "dtm_relief_m": 4.92,
+        "lrm_max_m": 4.13,
+        "dtm_volume_m3": 810.2,
+        "orientation_deg": 85.4
+      }
+    ]
+  },
+  {
+    "site_code": "Site B",
+    "tier": "Primary",
+    "region": "Southern Hopelchen, Campeche, Mexico",
+    "coordinates": "REDACTED (transmitted confidentially to INAH; SHA-256 committed 2026-12-07)",
+    "dtm_resolution_m": 0.33,
+    "raw_ground_points_500m_tile": 457961,
+    "ground_point_density_per_m2": 1.83,
+    "n_structures_ge_1_2m": 28,
+    "max_dtm_relief_m": 11.15,
+    "max_lrm_relief_m": 9.47,
+    "total_architectural_footprint_m2": 12756.2,
+    "total_engineered_dtm_volume_m3": 34907.8,
+    "local_dtm_range_m": 41.8,
+    "ortho_coherence": 1.47,
+    "canny_hough_lines": 103,
+    "ortho_line_pairs": 402,
+    "osm_ways_within_500m": 0,
+    "nearest_mayagis_site_km": 12.47,
+    "dist_valeriana_km": 29.43,
+    "top_5_structures": [
+      {
+        "area_m2": 1534.8,
+        "dtm_relief_m": 11.15,
+        "lrm_max_m": 9.47,
+        "dtm_volume_m3": 6349.6,
+        "orientation_deg": 48.8
+      },
+      {
+        "area_m2": 474.9,
+        "dtm_relief_m": 9.74,
+        "lrm_max_m": 8.61,
+        "dtm_volume_m3": 2167.3,
+        "orientation_deg": 67.0
+      },
+      {
+        "area_m2": 1452.5,
+        "dtm_relief_m": 8.65,
+        "lrm_max_m": 6.46,
+        "dtm_volume_m3": 6113.0,
+        "orientation_deg": -70.6
+      },
+      {
+        "area_m2": 754.3,
+        "dtm_relief_m": 7.43,
+        "lrm_max_m": 7.1,
+        "dtm_volume_m3": 2429.0,
+        "orientation_deg": -9.0
+      },
+      {
+        "area_m2": 115.1,
+        "dtm_relief_m": 7.38,
+        "lrm_max_m": 5.17,
+        "dtm_volume_m3": 546.9,
+        "orientation_deg": 39.8
+      }
+    ]
+  },
+  {
+    "site_code": "Site C",
+    "tier": "Secondary (Road-Impacted)",
+    "region": "Interior Bacalar, Quintana Roo, Mexico",
+    "coordinates": "REDACTED (transmitted confidentially to INAH; SHA-256 committed 2026-12-07)",
+    "dtm_resolution_m": 0.33,
+    "raw_ground_points_500m_tile": 1616627,
+    "ground_point_density_per_m2": 6.47,
+    "n_structures_ge_1_2m": 22,
+    "max_dtm_relief_m": 6.38,
+    "max_lrm_relief_m": 5.77,
+    "total_architectural_footprint_m2": 6632.8,
+    "total_engineered_dtm_volume_m3": 19646.0,
+    "local_dtm_range_m": 20.3,
+    "ortho_coherence": 1.22,
+    "canny_hough_lines": 121,
+    "ortho_line_pairs": 425,
+    "osm_ways_within_500m": 1,
+    "nearest_mayagis_site_km": 8.7,
+    "dist_valeriana_km": 20.27,
+    "top_5_structures": [
+      {
+        "area_m2": 297.4,
+        "dtm_relief_m": 6.38,
+        "lrm_max_m": 5.77,
+        "dtm_volume_m3": 981.0,
+        "orientation_deg": 9.8
+      },
+      {
+        "area_m2": 617.1,
+        "dtm_relief_m": 5.77,
+        "lrm_max_m": 4.67,
+        "dtm_volume_m3": 1938.1,
+        "orientation_deg": 63.2
+      },
+      {
+        "area_m2": 389.9,
+        "dtm_relief_m": 5.51,
+        "lrm_max_m": 4.96,
+        "dtm_volume_m3": 1167.8,
+        "orientation_deg": 54.4
+      },
+      {
+        "area_m2": 1030.3,
+        "dtm_relief_m": 5.43,
+        "lrm_max_m": 4.81,
+        "dtm_volume_m3": 3736.2,
+        "orientation_deg": -73.7
+      },
+      {
+        "area_m2": 311.8,
+        "dtm_relief_m": 4.87,
+        "lrm_max_m": 3.74,
+        "dtm_volume_m3": 1043.5,
+        "orientation_deg": 70.5
+      }
+    ]
+  }
+]
